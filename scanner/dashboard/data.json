@@ -1,110 +1,38 @@
 {
-  "generated_at": "2026-12-27T14:21:29.597600+00:00",
+  "generated_at": "2026-12-28T17:38:31.148467+00:00",
   "fear_greed": {
-    "index": 16,
-    "trend": 2,
+    "index": 13,
+    "trend": 1,
     "label": "Extreme Fear"
   },
   "projects": [
     {
       "symbol": "STRK",
-      "score": 59.9,
+      "score": 52.2,
       "rating": "WATCH",
-      "price": 0.061448,
-      "mcap_m": 496.275426,
-      "p7d": 21.5203,
-      "ath_chg": -98.60778,
-      "volume": 132740185,
-      "tvl": 6849.083866310848,
+      "price": 0.054489,
+      "mcap_m": 439.557317,
+      "p7d": 11.5405,
+      "ath_chg": -98.76543,
+      "volume": 92019055,
+      "tvl": 6752.642397013423,
       "breakdown": {
-        "momentum_24h": 60,
-        "momentum_7d": 85,
+        "momentum_24h": 0,
+        "momentum_7d": 70,
         "momentum_30d": 95,
         "ath_discount": 95,
         "volume_mcap": 70,
         "tvl_level": 10,
-        "tvl_change_7d": 65,
-        "fear_greed": 84,
+        "tvl_change_7d": 50,
+        "fear_greed": 87,
         "github_activity": 10,
         "mcap_upside": 55,
         "social": 30
       },
       "signals": [
-        "7d+22%",
-        "30d+90%",
+        "7d+12%",
+        "30d+80%",
         "ATH-99%",
-        "Vol/MC:0.27"
-      ],
-      "social": {
-        "threads": 0,
-        "upvotes": 0,
-        "comments": 0,
-        "sentiment": 50,
-        "score": 0,
-        "top_threads": []
-      }
-    },
-    {
-      "symbol": "DRIFT",
-      "score": 49.1,
-      "rating": "CAUTION",
-      "price": 0.00622029,
-      "mcap_m": 4.566402,
-      "p7d": 5.2327,
-      "ath_chg": -99.76115,
-      "volume": 1444461,
-      "tvl": 0,
-      "breakdown": {
-        "momentum_24h": 40,
-        "momentum_7d": 55,
-        "momentum_30d": 0,
-        "ath_discount": 95,
-        "volume_mcap": 85,
-        "tvl_level": 10,
-        "tvl_change_7d": 30,
-        "fear_greed": 84,
-        "github_activity": 15,
-        "mcap_upside": 95,
-        "social": 30
-      },
-      "signals": [
-        "ATH-100%",
-        "Vol/MC:0.32"
-      ],
-      "social": {
-        "threads": 0,
-        "upvotes": 0,
-        "comments": 0,
-        "sentiment": 50,
-        "score": 0,
-        "top_threads": []
-      }
-    },
-    {
-      "symbol": "BERA",
-      "score": 48.8,
-      "rating": "CAUTION",
-      "price": 0.068858,
-      "mcap_m": 26.347249,
-      "p7d": 6.9306,
-      "ath_chg": -99.5356,
-      "volume": 5513608,
-      "tvl": 0,
-      "breakdown": {
-        "momentum_24h": 40,
-        "momentum_7d": 55,
-        "momentum_30d": 10,
-        "ath_discount": 95,
-        "volume_mcap": 70,
-        "tvl_level": 10,
-        "tvl_change_7d": 30,
-        "fear_greed": 84,
-        "github_activity": 15,
-        "mcap_upside": 95,
-        "social": 30
-      },
-      "signals": [
-        "ATH-100%",
         "Vol/MC:0.21"
       ],
       "social": {
@@ -117,31 +45,67 @@
       }
     },
     {
-      "symbol": "KAITO",
-      "score": 45.1,
+      "symbol": "BERA",
+      "score": 47.7,
       "rating": "CAUTION",
-      "price": 0.1104,
-      "mcap_m": 26.66259,
-      "p7d": -0.0526,
-      "ath_chg": -96.17233,
-      "volume": 6209644,
+      "price": 0.063769,
+      "mcap_m": 24.408414,
+      "p7d": 5.1306,
+      "ath_chg": -99.56992,
+      "volume": 4219477,
       "tvl": 0,
       "breakdown": {
-        "momentum_24h": 40,
-        "momentum_7d": 35,
-        "momentum_30d": 0,
+        "momentum_24h": 10,
+        "momentum_7d": 55,
+        "momentum_30d": 25,
         "ath_discount": 95,
         "volume_mcap": 70,
         "tvl_level": 10,
         "tvl_change_7d": 30,
-        "fear_greed": 84,
+        "fear_greed": 87,
+        "github_activity": 15,
+        "mcap_upside": 95,
+        "social": 30
+      },
+      "signals": [
+        "ATH-100%",
+        "Vol/MC:0.17"
+      ],
+      "social": {
+        "threads": 0,
+        "upvotes": 0,
+        "comments": 0,
+        "sentiment": 50,
+        "score": 0,
+        "top_threads": []
+      }
+    },
+    {
+      "symbol": "KAITO",
+      "score": 47.2,
+      "rating": "CAUTION",
+      "price": 0.107058,
+      "mcap_m": 25.836672,
+      "p7d": 6.3572,
+      "ath_chg": -96.28823,
+      "volume": 7291872,
+      "tvl": 0,
+      "breakdown": {
+        "momentum_24h": 25,
+        "momentum_7d": 55,
+        "momentum_30d": 10,
+        "ath_discount": 95,
+        "volume_mcap": 70,
+        "tvl_level": 10,
+        "tvl_change_7d": 30,
+        "fear_greed": 87,
         "github_activity": 10,
         "mcap_upside": 95,
         "social": 30
       },
       "signals": [
         "ATH-96%",
-        "Vol/MC:0.23"
+        "Vol/MC:0.28"
       ],
       "social": {
         "threads": 0,
@@ -153,66 +117,31 @@
       }
     },
     {
-      "symbol": "S",
-      "score": 44.7,
+      "symbol": "DRIFT",
+      "score": 44.5,
       "rating": "CAUTION",
-      "price": 0.02601905,
-      "mcap_m": 114.061419,
-      "p7d": 2.7191,
-      "ath_chg": -97.47258,
-      "volume": 14840018,
+      "price": 0.00585805,
+      "mcap_m": 4.301722,
+      "p7d": -3.2449,
+      "ath_chg": -99.77506,
+      "volume": 1587610,
       "tvl": 0,
       "breakdown": {
-        "momentum_24h": 40,
-        "momentum_7d": 45,
-        "momentum_30d": 25,
+        "momentum_24h": 10,
+        "momentum_7d": 35,
+        "momentum_30d": 0,
         "ath_discount": 95,
-        "volume_mcap": 50,
+        "volume_mcap": 85,
         "tvl_level": 10,
         "tvl_change_7d": 30,
-        "fear_greed": 84,
-        "github_activity": 10,
-        "mcap_upside": 70,
+        "fear_greed": 87,
+        "github_activity": 15,
+        "mcap_upside": 95,
         "social": 30
       },
       "signals": [
-        "ATH-97%"
-      ],
-      "social": {
-        "threads": 0,
-        "upvotes": 0,
-        "comments": 0,
-        "sentiment": 50,
-        "score": 0,
-        "top_threads": []
-      }
-    },
-    {
-      "symbol": "ENA",
-      "score": 44.0,
-      "rating": "CAUTION",
-      "price": 0.129552,
-      "mcap_m": 1761.062688,
-      "p7d": 2.1271,
-      "ath_chg": -91.46391,
-      "volume": 127949719,
-      "tvl": 335973903.11254716,
-      "breakdown": {
-        "momentum_24h": 50,
-        "momentum_7d": 45,
-        "momentum_30d": 65,
-        "ath_discount": 85,
-        "volume_mcap": 30,
-        "tvl_level": 45,
-        "tvl_change_7d": 30,
-        "fear_greed": 84,
-        "github_activity": 10,
-        "mcap_upside": 25,
-        "social": 30
-      },
-      "signals": [
-        "30d+20%",
-        "ATH-91%"
+        "ATH-100%",
+        "Vol/MC:0.37"
       ],
       "social": {
         "threads": 0,
@@ -225,30 +154,101 @@
     },
     {
       "symbol": "EIGEN",
-      "score": 43.8,
+      "score": 44.0,
       "rating": "CAUTION",
-      "price": 0.069455,
-      "mcap_m": 74.444159,
-      "p7d": -20.7355,
-      "ath_chg": -98.76978,
-      "volume": 6362814,
-      "tvl": 3338676608.3230915,
+      "price": 0.065342,
+      "mcap_m": 70.042096,
+      "p7d": -9.9068,
+      "ath_chg": -98.84263,
+      "volume": 6986656,
+      "tvl": 3221145585.427919,
       "breakdown": {
-        "momentum_24h": 40,
-        "momentum_7d": 0,
+        "momentum_24h": 10,
+        "momentum_7d": 20,
         "momentum_30d": 0,
         "ath_discount": 95,
         "volume_mcap": 50,
         "tvl_level": 75,
         "tvl_change_7d": 50,
-        "fear_greed": 84,
+        "fear_greed": 87,
         "github_activity": 15,
         "mcap_upside": 85,
         "social": 30
       },
       "signals": [
         "ATH-99%",
-        "TVL$3.3B"
+        "TVL$3.2B"
+      ],
+      "social": {
+        "threads": 0,
+        "upvotes": 0,
+        "comments": 0,
+        "sentiment": 50,
+        "score": 0,
+        "top_threads": []
+      }
+    },
+    {
+      "symbol": "S",
+      "score": 43.6,
+      "rating": "CAUTION",
+      "price": 0.02468272,
+      "mcap_m": 108.135289,
+      "p7d": 2.8597,
+      "ath_chg": -97.60239,
+      "volume": 14898103,
+      "tvl": 0,
+      "breakdown": {
+        "momentum_24h": 25,
+        "momentum_7d": 45,
+        "momentum_30d": 25,
+        "ath_discount": 95,
+        "volume_mcap": 50,
+        "tvl_level": 10,
+        "tvl_change_7d": 30,
+        "fear_greed": 87,
+        "github_activity": 10,
+        "mcap_upside": 70,
+        "social": 30
+      },
+      "signals": [
+        "ATH-98%"
+      ],
+      "social": {
+        "threads": 0,
+        "upvotes": 0,
+        "comments": 0,
+        "sentiment": 50,
+        "score": 0,
+        "top_threads": []
+      }
+    },
+    {
+      "symbol": "ENA",
+      "score": 42.6,
+      "rating": "CAUTION",
+      "price": 0.121534,
+      "mcap_m": 1650.30496,
+      "p7d": 1.1948,
+      "ath_chg": -91.99221,
+      "volume": 209563208,
+      "tvl": 335960016.9111694,
+      "breakdown": {
+        "momentum_24h": 10,
+        "momentum_7d": 45,
+        "momentum_30d": 65,
+        "ath_discount": 85,
+        "volume_mcap": 50,
+        "tvl_level": 45,
+        "tvl_change_7d": 30,
+        "fear_greed": 87,
+        "github_activity": 10,
+        "mcap_upside": 25,
+        "social": 30
+      },
+      "signals": [
+        "30d+23%",
+        "ATH-92%"
       ],
       "social": {
         "threads": 0,
@@ -261,100 +261,30 @@
     },
     {
       "symbol": "RESOLV",
-      "score": 42.9,
+      "score": 39.9,
       "rating": "CAUTION",
-      "price": 0.00768902,
-      "mcap_m": 4.096645,
-      "p7d": -32.4266,
-      "ath_chg": -98.11793,
-      "volume": 2161260,
-      "tvl": 6054688.245553374,
+      "price": 0.00679074,
+      "mcap_m": 3.616863,
+      "p7d": -26.1604,
+      "ath_chg": -98.33781,
+      "volume": 3409329,
+      "tvl": 5979929.771056103,
       "breakdown": {
-        "momentum_24h": 40,
+        "momentum_24h": 0,
         "momentum_7d": 0,
         "momentum_30d": 0,
         "ath_discount": 95,
         "volume_mcap": 95,
         "tvl_level": 10,
         "tvl_change_7d": 30,
-        "fear_greed": 84,
+        "fear_greed": 87,
         "github_activity": 10,
         "mcap_upside": 95,
         "social": 30
       },
       "signals": [
         "ATH-98%",
-        "Vol/MC:0.53"
-      ],
-      "social": {
-        "threads": 0,
-        "upvotes": 0,
-        "comments": 0,
-        "sentiment": 50,
-        "score": 0,
-        "top_threads": []
-      }
-    },
-    {
-      "symbol": "PENDLE",
-      "score": 41.4,
-      "rating": "CAUTION",
-      "price": 0.971699,
-      "mcap_m": 169.378225,
-      "p7d": 4.3662,
-      "ath_chg": -87.05001,
-      "volume": 22023335,
-      "tvl": 3521160.1853360566,
-      "breakdown": {
-        "momentum_24h": 60,
-        "momentum_7d": 45,
-        "momentum_30d": 10,
-        "ath_discount": 70,
-        "volume_mcap": 50,
-        "tvl_level": 10,
-        "tvl_change_7d": 15,
-        "fear_greed": 84,
-        "github_activity": 15,
-        "mcap_upside": 70,
-        "social": 30
-      },
-      "signals": [
-        "ATH-87%"
-      ],
-      "social": {
-        "threads": 0,
-        "upvotes": 0,
-        "comments": 0,
-        "sentiment": 50,
-        "score": 0,
-        "top_threads": []
-      }
-    },
-    {
-      "symbol": "TAO",
-      "score": 40.6,
-      "rating": "CAUTION",
-      "price": 186.18,
-      "mcap_m": 2184.742653,
-      "p7d": 7.4083,
-      "ath_chg": -75.4248,
-      "volume": 157570473,
-      "tvl": 0,
-      "breakdown": {
-        "momentum_24h": 60,
-        "momentum_7d": 55,
-        "momentum_30d": 25,
-        "ath_discount": 70,
-        "volume_mcap": 30,
-        "tvl_level": 10,
-        "tvl_change_7d": 30,
-        "fear_greed": 84,
-        "github_activity": 25,
-        "mcap_upside": 25,
-        "social": 30
-      },
-      "signals": [
-        "ATH-75%"
+        "Vol/MC:0.94"
       ],
       "social": {
         "threads": 0,
@@ -367,23 +297,23 @@
     },
     {
       "symbol": "GRASS",
-      "score": 39.5,
+      "score": 38.9,
       "rating": "CAUTION",
-      "price": 0.306683,
-      "mcap_m": 225.098455,
-      "p7d": -1.9502,
-      "ath_chg": -92.12069,
-      "volume": 16079225,
+      "price": 0.292989,
+      "mcap_m": 215.107593,
+      "p7d": -0.5551,
+      "ath_chg": -92.4725,
+      "volume": 18197323,
       "tvl": 0,
       "breakdown": {
-        "momentum_24h": 40,
+        "momentum_24h": 10,
         "momentum_7d": 35,
         "momentum_30d": 10,
         "ath_discount": 85,
-        "volume_mcap": 30,
+        "volume_mcap": 50,
         "tvl_level": 10,
         "tvl_change_7d": 30,
-        "fear_greed": 84,
+        "fear_greed": 87,
         "github_activity": 10,
         "mcap_upside": 70,
         "social": 30
@@ -401,30 +331,101 @@
       }
     },
     {
-      "symbol": "JUP",
-      "score": 37.9,
+      "symbol": "PENDLE",
+      "score": 38.3,
       "rating": "CAUTION",
-      "price": 0.197042,
-      "mcap_m": 670.005501,
-      "p7d": -0.9614,
-      "ath_chg": -90.14796,
-      "volume": 25412944,
+      "price": 0.918255,
+      "mcap_m": 159.850453,
+      "p7d": 4.5342,
+      "ath_chg": -87.76227,
+      "volume": 26937532,
+      "tvl": 2911447.2634766777,
+      "breakdown": {
+        "momentum_24h": 10,
+        "momentum_7d": 45,
+        "momentum_30d": 10,
+        "ath_discount": 70,
+        "volume_mcap": 70,
+        "tvl_level": 10,
+        "tvl_change_7d": 5,
+        "fear_greed": 87,
+        "github_activity": 15,
+        "mcap_upside": 70,
+        "social": 30
+      },
+      "signals": [
+        "ATH-88%",
+        "Vol/MC:0.17"
+      ],
+      "social": {
+        "threads": 0,
+        "upvotes": 0,
+        "comments": 0,
+        "sentiment": 50,
+        "score": 0,
+        "top_threads": []
+      }
+    },
+    {
+      "symbol": "TAO",
+      "score": 36.8,
+      "rating": "CAUTION",
+      "price": 174.51,
+      "mcap_m": 2046.558558,
+      "p7d": 5.6059,
+      "ath_chg": -76.96591,
+      "volume": 97713284,
       "tvl": 0,
       "breakdown": {
-        "momentum_24h": 50,
+        "momentum_24h": 10,
+        "momentum_7d": 55,
+        "momentum_30d": 25,
+        "ath_discount": 70,
+        "volume_mcap": 30,
+        "tvl_level": 10,
+        "tvl_change_7d": 30,
+        "fear_greed": 87,
+        "github_activity": 25,
+        "mcap_upside": 25,
+        "social": 30
+      },
+      "signals": [
+        "ATH-77%"
+      ],
+      "social": {
+        "threads": 0,
+        "upvotes": 0,
+        "comments": 0,
+        "sentiment": 50,
+        "score": 0,
+        "top_threads": []
+      }
+    },
+    {
+      "symbol": "JUP",
+      "score": 34.9,
+      "rating": "HOLD",
+      "price": 0.185757,
+      "mcap_m": 631.469932,
+      "p7d": -0.4206,
+      "ath_chg": -90.71221,
+      "volume": 32943858,
+      "tvl": 0,
+      "breakdown": {
+        "momentum_24h": 10,
         "momentum_7d": 35,
         "momentum_30d": 10,
         "ath_discount": 85,
         "volume_mcap": 30,
         "tvl_level": 10,
         "tvl_change_7d": 30,
-        "fear_greed": 84,
+        "fear_greed": 87,
         "github_activity": 10,
         "mcap_upside": 40,
         "social": 30
       },
       "signals": [
-        "ATH-90%"
+        "ATH-91%"
       ],
       "social": {
         "threads": 0,
@@ -437,23 +438,23 @@
     },
     {
       "symbol": "ONDO",
-      "score": 32.9,
+      "score": 33.9,
       "rating": "HOLD",
-      "price": 0.155171,
-      "mcap_m": 755.55761,
-      "p7d": -29.1013,
-      "ath_chg": -92.74953,
-      "volume": 50563815,
+      "price": 0.143553,
+      "mcap_m": 698.575332,
+      "p7d": -7.117,
+      "ath_chg": -93.29241,
+      "volume": 70419529,
       "tvl": 0,
       "breakdown": {
-        "momentum_24h": 50,
-        "momentum_7d": 0,
+        "momentum_24h": 10,
+        "momentum_7d": 20,
         "momentum_30d": 0,
         "ath_discount": 85,
-        "volume_mcap": 30,
+        "volume_mcap": 50,
         "tvl_level": 10,
         "tvl_change_7d": 30,
-        "fear_greed": 84,
+        "fear_greed": 87,
         "github_activity": 10,
         "mcap_upside": 40,
         "social": 30
@@ -472,23 +473,23 @@
     },
     {
       "symbol": "HYPE",
-      "score": 28.8,
+      "score": 33.1,
       "rating": "HOLD",
-      "price": 69.4,
-      "mcap_m": 16312.868135,
-      "p7d": 4.1183,
-      "ath_chg": -29.15615,
-      "volume": 241442429,
+      "price": 68.28,
+      "mcap_m": 16042.973547,
+      "p7d": 2.783,
+      "ath_chg": -30.29871,
+      "volume": 489427451,
       "tvl": 0,
       "breakdown": {
         "momentum_24h": 40,
         "momentum_7d": 45,
-        "momentum_30d": 40,
-        "ath_discount": 15,
-        "volume_mcap": 10,
+        "momentum_30d": 50,
+        "ath_discount": 30,
+        "volume_mcap": 30,
         "tvl_level": 10,
         "tvl_change_7d": 30,
-        "fear_greed": 84,
+        "fear_greed": 87,
         "github_activity": 15,
         "mcap_upside": 10,
         "social": 30
